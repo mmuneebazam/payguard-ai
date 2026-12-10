@@ -1,0 +1,1 @@
+The MVP uses additive heuristic signals capped at 100. Bands are Low 0–29, Medium 30–59, and High 60–100. Points represent review priority, not fraud probability. Rule changes require rationale, tests, false-positive assessment, and documentation updates. Thresholds must be reviewed against company currency and transaction patterns.
