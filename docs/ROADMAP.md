@@ -1,0 +1,1 @@
+Phase 1: harden company isolation, currency handling, access controls, and Odoo compatibility. Phase 2: company-scoped configurable weights. Phase 3: immutable review history. Phase 4: OCR-assisted extraction with human confirmation. Phase 5: optional privacy-reviewed AI narratives that cannot change scores or approve bills.
