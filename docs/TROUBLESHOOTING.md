@@ -1,0 +1,1 @@
+If the module is missing, verify the addon directory is in addons_path and restart Odoo. If installation fails, inspect the server traceback and validate XML syntax. If the panel is absent, verify Accounting is installed and the inherited form view is active. Reproduce issues on a disposable database.
