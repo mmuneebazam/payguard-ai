@@ -1,0 +1,1 @@
+Decision: candidate searches should be company-scoped. Rationale: prevent cross-company data leakage and false matches. Multi-company runtime tests are required before production.
