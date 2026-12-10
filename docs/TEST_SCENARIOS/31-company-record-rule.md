@@ -1,0 +1,1 @@
+Verify that duplicate candidates are filtered by normal Odoo record rules and the bill's company. A search must not use elevated access to expose another company's accounting records.
