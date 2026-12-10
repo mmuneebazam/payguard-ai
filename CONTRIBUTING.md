@@ -1,0 +1,1 @@
+Create focused branches and keep each change scoped to one behavior. Add regression coverage for changed risk rules. Run Python compilation, XML parsing, and Odoo TransactionCase tests on a disposable Odoo 19 database. Document scoring changes and expected false positives. Never commit credentials, production invoices, customer data, or database dumps.
