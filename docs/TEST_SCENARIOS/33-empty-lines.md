@@ -1,0 +1,1 @@
+Test a draft vendor bill with no invoice lines. Analysis should handle incomplete data safely and must not crash when totals or dates are unset.
