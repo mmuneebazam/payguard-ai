@@ -1,0 +1,1 @@
+Use fictional vendor names such as Example Components Ltd and references like DEMO-INV-0001. Label screenshots as synthetic. Never use actual client invoices, supplier bank information, or personal identifiers in demos.
