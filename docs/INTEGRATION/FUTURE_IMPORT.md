@@ -1,0 +1,1 @@
+Imported bills should pass through normal Odoo validations before risk analysis. Import integrations must preserve source identifiers and idempotency keys to avoid creating duplicates through retries.
