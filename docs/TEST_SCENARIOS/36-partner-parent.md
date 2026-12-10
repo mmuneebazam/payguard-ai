@@ -1,0 +1,1 @@
+Test a supplier with multiple child contacts. Decide whether duplicate matching uses the commercial partner or exact partner record, and add cases to prevent accidental cross-contact matches.
