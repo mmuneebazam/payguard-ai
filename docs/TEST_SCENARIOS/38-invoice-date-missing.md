@@ -1,0 +1,1 @@
+Test a bill without an invoice date. The amount/date duplicate rule should skip safely and should explain missing prerequisites if the product later exposes diagnostic findings.
