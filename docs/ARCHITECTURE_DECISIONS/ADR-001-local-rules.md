@@ -1,0 +1,1 @@
+Decision: keep MVP risk scoring deterministic and local. Rationale: reproducibility, testability, and reduced disclosure of financial data. Consequence: rules are heuristics and need periodic finance-owner review.
