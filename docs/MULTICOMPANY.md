@@ -1,0 +1,1 @@
+Duplicate searches must be limited to the bill's company unless an explicitly authorized shared-vendor policy exists. Shared supplier records do not make invoices interchangeable. Validate allowed-company context, journals, currencies, record rules, and multi-company users before deployment.
