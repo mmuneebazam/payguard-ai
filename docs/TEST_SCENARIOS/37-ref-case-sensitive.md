@@ -1,0 +1,1 @@
+Create otherwise identical bills with references differing only by letter case. Record the intended comparison policy and verify it remains stable across database collations.
