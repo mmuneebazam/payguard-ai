@@ -1,0 +1,1 @@
+Review Odoo 19 compatibility when dependencies change. Keep manifest data files ordered, avoid unnecessary sudo, add tests for every rule change, and update documentation whenever scoring thresholds or move-type behavior changes.
