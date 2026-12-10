@@ -1,0 +1,1 @@
+A feature is done only when its behavior is documented, access implications are reviewed, regression tests are added, Odoo 19 staging validation passes, and known limitations are disclosed. A commit or static check alone is not evidence of runtime correctness.
