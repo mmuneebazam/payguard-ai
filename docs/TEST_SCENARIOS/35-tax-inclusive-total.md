@@ -1,0 +1,1 @@
+Test totals with different tax configurations. Duplicate matching should use the same clearly defined total field and currency precision; tax differences must not be mistaken for equal invoice value.
