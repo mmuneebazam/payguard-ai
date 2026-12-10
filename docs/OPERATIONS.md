@@ -1,0 +1,1 @@
+Analyze a bill after vendor, reference, date, currency, and lines are complete. Read every finding rather than relying on the score alone. Verify supplier documents, purchase records, and prior payments. Escalate unresolved high-risk findings to the finance controller. Re-run analysis after material edits. Low risk is not proof of legitimacy; high risk is not proof of fraud.
