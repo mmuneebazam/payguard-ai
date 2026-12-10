@@ -1,0 +1,1 @@
+Open Accounting → Vendors → Bills, select a vendor bill, and click Analyze Risk. Read the risk level and each finding. Independently verify the supplier document and related records. Follow the organization's approval process. PayGuard does not approve, post, or pay bills. Contact the Odoo administrator if the panel is missing.
