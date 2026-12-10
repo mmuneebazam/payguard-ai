@@ -1,0 +1,1 @@
+A future vendor profile view may summarize recent review findings, but it must distinguish historical alerts from current supplier status. It must not label a supplier fraudulent based on heuristic bill matches.
