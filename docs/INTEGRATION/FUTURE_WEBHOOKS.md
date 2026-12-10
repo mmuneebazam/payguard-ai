@@ -1,0 +1,1 @@
+Any future webhook must authenticate callers, validate signatures, prevent replay, minimize payloads, and avoid exposing financial details in logs. Webhook events must never trigger payment or posting actions by themselves.
