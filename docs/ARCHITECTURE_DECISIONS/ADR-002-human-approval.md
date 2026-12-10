@@ -1,0 +1,1 @@
+Decision: PayGuard never approves, posts, or pays vendor bills. Rationale: financial authorization must remain within established accounting controls. Any future workflow integration requires separate authorization and audit review.
