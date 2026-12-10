@@ -1,0 +1,1 @@
+Future notifications should avoid exposing invoice totals or supplier-sensitive data in email subjects or external messaging channels. Link authorized users back to Odoo and respect access checks at view time.
