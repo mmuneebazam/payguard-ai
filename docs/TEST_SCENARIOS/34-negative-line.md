@@ -1,0 +1,1 @@
+Use negative invoice lines and mixed positive/negative totals. Confirm the score uses the intended signed or absolute total policy and that the behavior is documented.
