@@ -1,0 +1,1 @@
+The current MVP stores only the latest score, findings, and timestamp on the bill. It is not a complete immutable audit log. If historical reviews are required, add a dedicated append-only review model with reviewer identity, timestamp, source bill, rule version, and outcome.
