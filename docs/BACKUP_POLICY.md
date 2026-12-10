@@ -1,0 +1,1 @@
+Before installing or upgrading an accounting addon, take a database and filestore backup and verify restoration. Retain backups according to company policy and protect them as sensitive financial records.
