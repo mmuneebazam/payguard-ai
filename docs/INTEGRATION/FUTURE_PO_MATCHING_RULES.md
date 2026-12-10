@@ -1,0 +1,1 @@
+Future PO matching should define quantity, unit-of-measure, price, tax, receipt, and currency tolerances. Approved purchase order amendments and partial receipts must be considered before raising a mismatch.
