@@ -1,0 +1,1 @@
+A future review queue may prioritize flagged bills by score and age. Queue membership must not change invoice state, payment eligibility, or approval rights. Reviewers must be able to see the reasons behind every priority.
