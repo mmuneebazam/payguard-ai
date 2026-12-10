@@ -77,6 +77,7 @@ class AccountMove(models.Model):
             return self.env["account.move"]
         return self.env["account.move"].search([
             ("id", "!=", self.id),
+            ("company_id", "=", self.company_id.id),
             ("move_type", "=", self.move_type),
             ("partner_id", "=", self.partner_id.id),
             ("ref", "=", self.ref),
@@ -91,8 +92,10 @@ class AccountMove(models.Model):
         end = self.invoice_date + timedelta(days=self.DUPLICATE_DATE_WINDOW_DAYS)
         candidates = self.env["account.move"].search([
             ("id", "!=", self.id),
+            ("company_id", "=", self.company_id.id),
             ("move_type", "=", self.move_type),
             ("partner_id", "=", self.partner_id.id),
+            ("currency_id", "=", self.currency_id.id),
             ("invoice_date", ">=", start),
             ("invoice_date", "<=", end),
             ("state", "!=", "cancel"),
