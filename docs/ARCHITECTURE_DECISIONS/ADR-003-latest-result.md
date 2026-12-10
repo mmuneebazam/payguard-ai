@@ -1,0 +1,1 @@
+Decision: MVP stores the latest analysis on account.move. Consequence: prior runs are overwritten and there is no immutable review history. A future review model is required if historical evidence is needed.
