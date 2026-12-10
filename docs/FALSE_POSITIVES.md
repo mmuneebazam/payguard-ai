@@ -1,0 +1,1 @@
+Potential false positives include recurring monthly bills, legitimate split invoices, credit notes, suppliers reusing references, and repeated service charges. Verify supplier document, reference, date, currency, purchase order, and prior payment status. Never reject or pay a bill solely because of a PayGuard score.
