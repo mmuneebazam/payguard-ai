@@ -1,0 +1,1 @@
+Back up the database and filestore. Install on staging first. Test representative vendor bills, company boundaries, currencies, access rights, and view behavior. Run Odoo tests and inspect logs. Obtain accounting-owner approval before production rollout. Keep a tested rollback plan. Never test experimental rules against live accounting data without an approved change window.
