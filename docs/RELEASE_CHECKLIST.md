@@ -1,0 +1,9 @@
+- [ ] Manifest and dependencies reviewed
+- [ ] Odoo 19 install and upgrade tested on staging
+- [ ] Python and XML static checks pass
+- [ ] TransactionCase suite passes
+- [ ] Multi-company and multi-currency behavior verified
+- [ ] Accounting access rights reviewed
+- [ ] False-positive guidance shared with finance
+- [ ] Backup and rollback plan approved
+- [ ] README limitations match implementation
