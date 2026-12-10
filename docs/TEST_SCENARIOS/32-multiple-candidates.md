@@ -1,0 +1,1 @@
+Create several candidate bills matching one supplier reference. Analysis should remain deterministic and must not silently imply that only one matching record exists. Define how reviewers can inspect all candidates.
