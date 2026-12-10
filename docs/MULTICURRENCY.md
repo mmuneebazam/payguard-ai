@@ -1,0 +1,1 @@
+Amounts in different currencies must never be compared as if they share a unit. Amount matching should require equal currencies or an explicit date-aware conversion policy. Conversion must use the correct company, rate date, and rounding precision. Validate cross-currency behavior before production use.
