@@ -1,0 +1,1 @@
+Install in development or staging first. Confirm Accounting is installed and intended users already have appropriate accounting access. Initial thresholds are code constants, not company-specific settings. Review them before deployment. Do not grant broader access to accounting records merely to make the panel visible.
