@@ -1,0 +1,1 @@
+Each user-visible release should record the addon version, behavior changes, migration notes, and known limitations. Do not claim an Odoo compatibility fix until tested on the target major version.
