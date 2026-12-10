@@ -1,0 +1,1 @@
+For each scoring rule, assert that its points are reflected in the total and its explanation is present. Ensure the score cap does not remove triggered reasons.
