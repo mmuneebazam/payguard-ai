@@ -1,0 +1,1 @@
+Aggregate dashboards should report counts and trends without exposing unnecessary invoice details. Define company scoping, access groups, date filters, and retention before building cross-company analytics.
