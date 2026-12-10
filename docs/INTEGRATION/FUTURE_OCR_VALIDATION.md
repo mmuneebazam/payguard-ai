@@ -1,0 +1,1 @@
+OCR-extracted supplier references, dates, totals, and tax values must be validated against Odoo partner and currency records. Preserve extracted text and confidence as provenance; never silently overwrite accounting fields.
