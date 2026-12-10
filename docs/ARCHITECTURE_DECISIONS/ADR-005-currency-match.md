@@ -1,0 +1,1 @@
+Decision: direct numeric amount matching is valid only for equal currencies. Conversion requires an explicit company- and date-aware policy. This is a correctness requirement, not a cosmetic enhancement.
