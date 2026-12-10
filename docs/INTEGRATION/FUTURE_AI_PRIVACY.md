@@ -1,0 +1,1 @@
+Before any AI service is enabled, document its provider, data residency, retention, access controls, and transmitted fields. Send only the minimum necessary structured signals and provide an administrator-controlled opt-in.
