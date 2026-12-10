@@ -1,0 +1,1 @@
+If external integrations are added, expose a versioned service contract with explicit permissions, company context, stable response schemas, and audit-friendly correlation identifiers. Never expose unrestricted account.move records.
