@@ -1,0 +1,1 @@
+Call the action on a recordset containing vendor bills, vendor refunds, and customer invoices. Eligible records should be processed independently and customer moves should remain untouched.
